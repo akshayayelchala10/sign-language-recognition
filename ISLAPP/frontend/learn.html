@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn ISL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="learn.html">Learn</a>
+    <a href="quiz.html">Quiz</a>
+    <button id="darkToggle">🌙</button>
+  </nav>
+
+  <h2>Learn Indian Sign Language</h2>
+
+  <div class="category-buttons">
+    <button onclick="startLearning('alphabets')">Learn Alphabets</button>
+    <button onclick="startLearning('phrases')">Learn Phrases</button>
+    <button onclick="startLearning('numbers')">Learn Numbers</button>
+
+  </div>
+
+  <div class="lesson" id="lessonContainer" style="display:none;">
+    <video id="signVideo" width="200" autoplay loop muted style="display:none;"></video>
+    <img id="signImage" src="" alt="Sign Animation" width="200">
+    <h3 id="signLabel"></h3>
+
+    <div>
+      <button onclick="prevSign()">Previous</button>
+      <button onclick="nextSign()">Next</button>
+      <button onclick="backToMenu()">Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+.translator-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 640px;
+  max-width: 100%;
+  height: 480px;
+  background-color: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+#webcam {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1); /* Mirror effect */
+}
+
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  transform: scaleX(-1); /* Mirror effect to match webcam */
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+#start-btn, #stop-btn {
+  padding: 12px 24px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+#start-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+#start-btn:hover {
+  background-color: #45a049;
+}
+
+#stop-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+#stop-btn:hover {
+  background-color: #da190b;
+}
+
+.prediction-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  min-width: 300px;
+}
+
+body.dark-mode .prediction-box {
+  background: rgba(40, 40, 40, 0.9);
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.05);
+}
+
+#prediction-text {
+  font-size: 2.5rem;
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+#confidence-text {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+body.dark-mode #confidence-text {
+  color: #ccc;
+}

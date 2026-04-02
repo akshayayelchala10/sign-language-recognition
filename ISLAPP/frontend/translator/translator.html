@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time ISL Translator</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="translator.css">
+</head>
+<body>
+  <!-- Navigation bar (reuse from index) -->
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../learn.html">Learn</a>
+    <a href="../quiz.html">Quiz</a>
+    <a href="translator.html">Translator</a>
+    <button id="darkToggle">🌙</button>
+  </nav>
+
+  <div class="container translator-container">
+    <h1>Real-Time ISL Translator</h1>
+    <p>Perform Indian Sign Language (A-E) in front of the camera.</p>
+    
+    <div class="video-wrapper">
+      <video id="webcam" autoplay playsinline></video>
+      <canvas id="overlay"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="start-btn">Start Translation</button>
+      <button id="stop-btn" style="display: none;">Stop Translation</button>
+    </div>
+
+    <div class="prediction-box">
+      <h2>Prediction: <span id="prediction-text">-</span></h2>
+      <p>Confidence: <span id="confidence-text">0.00</span></p>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+  <script src="translator.js"></script>
+</body>
+</html>
